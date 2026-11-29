@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NUTRICLOUD</string>
+    <string name="brand_tagline">HEALTHY FOOD • SMART NUTRITION</string>
+    <string name="brand_subtitle">Indian Hospital &amp; Healthcare Cloud Kitchen</string>
+    <string name="currency_symbol">₹</string>
+    <string name="phone_prefix">+91</string>
+</resources>
